@@ -115,12 +115,6 @@
     "role": "Student Instructor"
   },
   {
-    "name": "Celine Sung",
-    "grade": 9,
-    "academy": "AVPA-V",
-    "role": "Student Instructor"
-  },
-  {
     "name": "Anne Valtchev",
     "grade": 9,
     "academy": "AAST",
@@ -130,12 +124,6 @@
     "name": "Ariana Tarnowski",
     "grade": 9,
     "academy": "AEDT",
-    "role": "Student Instructor"
-  },
-  {
-    "name": "Arlette Ngabo",
-    "grade": 9,
-    "academy": "AMST",
     "role": "Student Instructor"
   },
   {
@@ -157,18 +145,6 @@
     "role": "Student Instructor"
   },
   {
-    "name": "Gheelim Lee",
-    "grade": 10,
-    "academy": "AMST",
-    "role": "Student Instructor"
-  },
-  {
-    "name": "Hailey Lee",
-    "grade": 9,
-    "academy": "AEDT",
-    "role": "Student Instructor"
-  },
-  {
     "name": "Maia Miyake",
     "grade": 9,
     "academy": "AMST",
@@ -176,12 +152,6 @@
   },
   {
     "name": "Sanam Hafizi",
-    "grade": 9,
-    "academy": "AMST",
-    "role": "Student Instructor"
-  },
-  {
-    "name": "Shaela Sen",
     "grade": 9,
     "academy": "AMST",
     "role": "Student Instructor"
