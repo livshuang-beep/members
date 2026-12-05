@@ -164,5 +164,12 @@
     "grade": 9,
     "academy": "AMST",
     "role": "Student Instructor"
+  },
+  {
+    "name": "Aurora Fernandes",
+    "grade": 10,
+    "academy": "AMST",
+    "role": "Student Instructor",
+    "description": "I have an interest in astronomy, and is curious about all sorts of sciences and wants to share that with people."
   }
 ]
