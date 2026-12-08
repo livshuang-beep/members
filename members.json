@@ -4,6 +4,7 @@
     "grade": 10,
     "academy": "AMST",
     "role": "President/Founder"
+    "description": Combining her shared passions for STEM, digital arts, and teaching, Olivia created Science by Sketch to help offer free, educational material for students by students. Her favorite topics to teach are human anatomy and chemistry. As president, she helps organize all of the projects, manage events, and run our weekly meetings to make sure everyone is on track with their progress. 
   },
   {
     "name": "Ayaansh Jain",
@@ -22,14 +23,14 @@
     "grade": 10,
     "academy": "AAST",
     "role": "Co-Secretary",
-    "description": "As Co-Secretary of Science by Sketch, I help keep the club organized and informed. I take meeting notes and turn our weekly agendas into clear reminder emails for the members. I also organize the club schedule and coordinate members’ availability for events. Through these responsibilities, I help make sure our events and meetings run smoothly."
+    "description": "As Co-Secretary of Science by Sketch, Audrey helps to keep the club organized and informed. She takes meeting notes and turns our weekly agendas into clear reminder emails for the members. She also organizes the club schedule and coordinates members’ availability for events. Through these responsibilities, Audrey helps make sure our events and meetings run smoothly."
   },
   {
     "name": "Krithik Saravanan",
     "grade": 10,
     "academy": "AMST",
     "role": "Treasurer A",
-    "description": "I am the Head Treasurer of Science by Sketch and will be generally teaching and creating content related to math, biology and computer science in addition to my treasurer duties."
+    "description": "Krithik is a Co-Treasurer of Science by Sketch and will be generally teaching and creating content related to math, biology and computer science in addition to his treasurer duties."
   },
   {
     "name": "Vivienne Huang",
@@ -63,31 +64,42 @@
     "description": "Jin is the social media director for Science By Sketch, and will be working to spread our creations beyond the club!"
   },
   {
+    "name": "Erin Kim",
+    "grade": 9,
+    "academy": "ABF",
+    "role": "Social Media",
+  },
+  {
     "name": "Lilian Fu",
     "grade": 9,
     "academy": "AMST",
     "role": "Social Media",
-    "description": "As a part of the Social Media Department, I will mainly focus on managing the Instagram, spreading the word about the club, and creating engaging content. I will help create posts, film and edit reels, design posters to post, and come up with new and creative ideas to keep SBS’s social media active and interesting. I’m always online and open to interacting with others, whether that means reaching out to people, responding to messages, or finding new ways to make connections."
+    "description": "As a part of the Social Media Department, Lilian mainly focuses on managing the Instagram, spreading the word about the club, and creating engaging content. She will help to create posts, film and edit reels, design posters to post, and come up with new and creative ideas to keep SBS’s social media active and interesting. She is always online and open to interacting with others, whether that means reaching out to people, responding to messages, or finding new ways to make connections."
   },
   {
     "name": "Nathan Ahn",
     "grade": 9,
     "academy": "AMST",
     "role": "Editor",
-    "description": "As an editor of Science by Sketch, I edit the member’s content to make sure it’s accurate and makes sense. :)"
+    "description": "As Lead Editor of Science by Sketch, Nathan edits the member’s content to make sure it’s accurate and makes sense. :)"
   },
   {
     "name": "Varun Kamesh",
     "grade": 10,
     "academy": "AAST",
     "role": "Editor"
+  {
+    "name": "Omar Shaik",
+    "grade": 9,
+    "academy": "AMST",
+    "role": "Editor",
   },
   {
     "name": "Muyoung Kim",
     "grade": 10,
     "academy": "ATCS",
     "role": "Sound/Media Engineer",
-    "description": "I have three years of experience with FL Studio, a popular digital audio workstation, and I often use it to make music. I'll mainly handle the post-production aspect of making podcasts, turning raw audio recordings into polished final products. I may also help with video editing in Adobe Premiere."
+    "description": "Muyoung has three years of experience with FL Studio, a popular digital audio workstation, and he often uses it to make music. He will mainly handle the post-production aspect of making podcasts, turning raw audio recordings into polished final products. He will also help with video editing in Adobe Premiere."
   },
   {
     "name": "Elia Suh",
@@ -100,20 +112,13 @@
     "grade": 10,
     "academy": "AEDT",
     "role": "Student Instructor",
-    "description": "Hi! I am a sophomore at BCA in AEDT. I am excited to be a part of Science by Sketch (SBS) as I enjoy art and teaching subjects I enjoy. My favorite form of art is just simple pencil and paper/digital paper. As a student instructor I will now be able to teach some of my favorite subjects in a fun and enjoyable way! I was able to be part of some teaching roles these past few years and can’t wait to continue now in SBS!"
+    "description": "Vincent is a sophomore at BCA in AEDT. He is really excited to be a part of Science by Sketch as he enjoys art and teaching subjects he likes. His favorite form of art is just simple pencil and paper. As a student instructor he will now be able to teach some of his favorite subjects in a fun and enjoyable way! Vincent was able to be part of some teaching roles these past few years and can’t wait to continue now in SBS!"
   },
   {
     "name": "Emily Sands",
     "grade": 9,
     "academy": "AVPA-V",
     "role": "Student Instructor"
-  },
-  {
-    "name": "Omar Shaik",
-    "grade": 9,
-    "academy": "AMST",
-    "role": "Student Instructor",
-    "description": "As a student instructor, I create articles, presentations, and graphics on a variety of topics to help SBS in its goals!"
   },
   {
     "name": "Aanya Jain",
@@ -132,7 +137,7 @@
     "grade": 9,
     "academy": "AEDT",
     "role": "Student Instructor",
-    "description": "I want to be a student instructor and get to create cartoons."
+    "description": "Ariana wants to be a student instructor and get to create cartoons."
   },
   {
     "name": "Austin Deng",
@@ -145,13 +150,6 @@
     "grade": 9,
     "academy": "AVPA",
     "role": "Student Instructor"
-  },
-  {
-    "name": "Erin Kim",
-    "grade": 9,
-    "academy": "ABF",
-    "role": "Student Instructor",
-    "description": "I'm an instructor specializing in doodles, slideshows, design, and writing. My goal in Science by Sketch is to simplify complex topics and teach others about them!"
   },
   {
     "name": "Maia Miyake",
@@ -170,6 +168,6 @@
     "grade": 10,
     "academy": "AMST",
     "role": "Student Instructor",
-    "description": "I have an interest in astronomy, and is curious about all sorts of sciences and wants to share that with people."
+    "description": "Aurora has an interest in astronomy. She is curious about all sorts of sciences and wants to share that with people."
   }
 ]
